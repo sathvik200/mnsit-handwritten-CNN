@@ -169,27 +169,6 @@ MNIST-Handwritten-Digit-Classification/
 
 ---
 
-## Installation
-
-Clone the repository:
-
-```bash
-git clone https://github.com/yourusername/mnist-handwritten-digit-classification.git
-```
-
-Navigate to the project directory:
-
-```bash
-cd mnist-handwritten-digit-classification
-```
-
-Install dependencies:
-
-```bash
-pip install -r requirements.txt
-```
-
----
 
 ## Running the Project
 
